@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+backend/sports_media.db
+backend/uploads/
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store
+
+# Images/Sample Data (Optional, but usually better to not push large binary blobs if they can be generated)
+# sample_data/official/
+# sample_data/mock_site/images/
